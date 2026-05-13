@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Datasets and runtime outputs
+/data/
+/results/
+!/results/final_retrieval_evaluation/
+/results/final_retrieval_evaluation/*
+!/results/final_retrieval_evaluation/plots/
+!/results/final_retrieval_evaluation/plots/**
+
+# Pretrained weights (download separately; see THIRD_PARTY_NOTICES.md and README.md)
+models/**/*.pth
+models/**/*.t7
+models/**/*.zip
+models/**/*.ckpt
+
+# External code (clone separately; see README.md)
+src/external/PointNeXt/
+src/external/dgcnn/
+src/external/point_transformer/
+
+# Editor / OS
+.vscode/
+*.code-workspace
+.idea/
+.DS_Store
+
+# Python virtual environments
+.env
+.venv/
+venv/
+
+# Personal notes (not part of the release)
+/notes/

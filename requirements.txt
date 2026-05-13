@@ -1,0 +1,25 @@
+# Runtime dependencies for the thesis code.
+# Tested with Python 3.9 on Ubuntu (WSL2) + CUDA.
+# Version specifiers are loose; tighten them in your own environment if needed.
+
+torch>=2.0
+numpy>=1.24,<2.0
+scipy>=1.10
+scikit-learn>=1.2
+pandas>=2.0
+tqdm>=4.65
+
+# Geometry / point cloud I/O
+trimesh>=4.0
+open3d>=0.17
+pyvista>=0.42
+
+# Plotting
+matplotlib>=3.7
+
+# Used by src/models/point_transformer.py
+torch-geometric>=2.4
+
+# APML and PointNeXt vendor their own native (CUDA) extensions; build them by
+# following the instructions in src/external/apml/README.md and the upstream
+# PointNeXt repository.
